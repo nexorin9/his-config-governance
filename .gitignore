@@ -1,0 +1,46 @@
+# Runtime / cache / build artifacts
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+coverage/
+.coverage
+.tox/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.cache/
+htmlcov/
+node_modules/
+target/
+.next/
+.nuxt/
+
+# Logs and runtime data (keep .gitkeep)
+logs/*.log
+data/sample/.cache/
+*.tmp
+*.bak
+*.temp
+*.swp
+*.swo
+
+# Round-level metadata that must NOT enter project subdir
+score.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

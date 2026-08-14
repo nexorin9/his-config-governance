@@ -1,0 +1,55 @@
+# 接口（INTERFACE）合规规则集
+#
+# 接口是 HIS 与医保平台/检验/影像系统对接的通道;风险:
+#   - endpoint 缺失 → 网关无法转发
+#   - schema_hash 缺失 → 字段变更无法感知,后续字段级事故频发
+#   - last_verified_at 超过 90 天 → 飞检/医保核查视为未巡检
+
+rules:
+  - code: IFC-REQ-001
+    severity: BLOCKER
+    field: endpoint
+    check: required
+    message: "endpoint 必填;缺失则网关无目标地址,接口实际不可用。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "信息科补 endpoint (含协议头)。"
+
+  - code: IFC-REQ-002
+    severity: BLOCKER
+    field: schema_hash
+    check: required
+    message: "schema_hash 必填;缺则字段变更无基线,事故回溯极困难。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "信息科补 schema_hash (SHA256 推荐)。"
+
+  - code: IFC-REQ-003
+    severity: ERROR
+    field: vendor
+    check: non_blank
+    message: "vendor 必填;飞检要求接口厂商可识别。"
+    system_action: "写入审计 ERROR。"
+    user_action: "信息科补厂商名称(对接系统厂商)。"
+
+  - code: IFC-REV-001
+    severity: WARN
+    field: last_verified_at
+    check: max_days_old:90
+    message: "接口超过 90 天未巡检;飞检/医保抽查会标记为失控接口。"
+    system_action: "写入审计 WARN。"
+    user_action: "信息科 90 天内重做连通性探测。"
+
+  - code: IFC-OWN-001
+    severity: ERROR
+    field: owner
+    check: non_blank
+    message: "owner 必填;接口出问题需明确对接工程师。"
+    system_action: "写入审计 ERROR。"
+    user_action: "信息科补责任人(科室 + 工号)。"
+
+  - code: IFC-URL-001
+    severity: BLOCKER
+    field: endpoint
+    check: pattern:^https?://
+    message: "endpoint 必须以 http:// 或 https:// 开头;非 URL 视为录入错误。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "信息科修正 endpoint。"

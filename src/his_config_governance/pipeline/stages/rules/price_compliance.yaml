@@ -1,0 +1,70 @@
+# 价表（PRICE）合规规则集
+#
+# 规则结构:
+#   code           规则编号(局部唯一,审计 messageId 拼前缀 PR-)
+#   severity       INFO / WARN / ERROR / BLOCKER
+#   message        人可读说明(给物价员 / 医保办)
+#   system_action  系统在命中时该做什么(写审计 / 阻塞 / 升级人工)
+#   user_action    业务人员该做什么(回退改价 / 复核 / 通知相关方)
+#   field          触发字段(可选;缺省 = payload 全字段)
+#   check          内置表达式 (jsonpath-like 简化版):
+#                   required            字段必填
+#                   min:<number>        数值最小
+#                   max:<number>        数值最大
+#                   date_order:A,B      A 必须早于 B (ISO8601 字符串)
+#                   enum:v1,v2,...      字段值必须在白名单内
+#                   non_blank           字段必须非空白字符串
+#                   non_negative        数值必须 >= 0
+#
+# 加载由 stages/compliance.py 的 ComplianceRuleRegistry 解析为 ComplianceRule 列表。
+# BLOCKER 触发即抛 ConfigChangeException(ErrorCode.COMPLIANCE_RULE_BLOCKER)。
+# WARN/ERROR/INFO 仅入 findings,不阻塞。
+
+rules:
+  - code: PRC-POS-001
+    severity: WARN
+    field: unit_price
+    check: non_negative
+    message: "unit_price 必须 ≥ 0,负价会被医保直接拒付。"
+    system_action: "写入审计 WARN,管线继续(后续 dryrun / apply 会再次核验)。"
+    user_action: "物价员修正价表后重新提交。"
+
+  - code: PRC-REQ-001
+    severity: BLOCKER
+    field: item_code
+    check: required
+    message: "item_code 必填;HIS 价表主键缺失将导致后续医保对码失败。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "补齐 item_code 后重新提交。"
+
+  - code: PRC-REQ-002
+    severity: WARN
+    field: source
+    check: non_blank
+    message: "source 字段为空,无法追溯价表来源系统(物价 / 招标 / 调价)。"
+    system_action: "写入审计 WARN,管线继续。"
+    user_action: "物价员补 source 字段(物价文件号 / 招标文号)。"
+
+  - code: PRC-DAT-001
+    severity: ERROR
+    field: effective_from
+    check: required
+    message: "effective_from 必填;价表生效日缺失,医保拒付申诉无法引用具体批次。"
+    system_action: "写入审计 ERROR,管线继续。"
+    user_action: "物价员补 effective_from (生效日期)。"
+
+  - code: PRC-DAT-002
+    severity: WARN
+    field: effective_to
+    check: date_order:effective_from,effective_to
+    message: "effective_to 必须晚于 effective_from;反序通常意味着录入错误。"
+    system_action: "写入审计 WARN。"
+    user_action: "物价员核对生效区间。"
+
+  - code: PRC-CAT-001
+    severity: BLOCKER
+    field: category
+    check: enum:诊查,治疗,检查,检验,手术,麻醉,卫生材料,药品,床位,护理,其他
+    message: "category 必须是医保目录类别之一,否则无法对码。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "物价员选择正确类别后重新提交。"

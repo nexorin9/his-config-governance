@@ -1,0 +1,88 @@
+{
+  "_doc": "FFDC 五字段与开放元数据治理框架 FirstFailureDataCapture 兼容结构 1:1 对照的 golden 快照。来源:github_ref/egeria/.../ConformanceSuiteRuntimeException.java(FFDC 五字段: className / actionDescription / causedBy / relatedProperties / caught)+ spec.md → ## 开源对照 → FFDC 异常。",
+  "_source_evidence": {
+    "framework": "open-metadata-implementation/common-services/ffdc-services/src/main/java/org/odpi/openmetadata/commonservices/ffdc/exceptions/OCFCheckedExceptionBase.java",
+    "captured_fields": [
+      "className → reportedClassName",
+      "actionDescription → reportedActionDescription",
+      "causedBy → reportedCausedBy",
+      "relatedProperties → relatedProperties",
+      "caughtException → caught"
+    ]
+  },
+  "_our_field_mapping": {
+    "reportedClassName": "源框架 FirstFailureDataCapture.className — 抛异常的类全名",
+    "reportedActionDescription": "源框架 FirstFailureDataCapture.actionDescription — 阶段 + 触发动作描述",
+    "reportedCausedBy": "源框架 FirstFailureDataCapture.causedBy — ErrorCode.messageId(HIS-CC-NNNN)",
+    "relatedProperties": "源框架 FirstFailureDataCapture.relatedProperties — 上下文 dict(qualified_name / kind / findings / event_id)",
+    "caught": "源框架 FirstFailureDataCapture.caught — 原始异常文本摘要,无时为空字符串"
+  },
+  "ffdc_compliance_cases": [
+    {
+      "_case": "compliance BLOCKER",
+      "reportedClassName": "his_config_governance.pipeline.stages.ComplianceStage",
+      "reportedActionDescription": "compliance stage on PRICE item",
+      "reportedCausedBy": "HIS-CC-2103",
+      "relatedProperties": {
+        "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+        "kind": "PRICE",
+        "findings": [
+          {
+            "code": "NEGATIVE_PRICE",
+            "severity": "BLOCKER",
+            "message": "unit_price < 0",
+            "field": "unit_price"
+          }
+        ]
+      },
+      "caught": "ValueError: invalid type"
+    },
+    {
+      "_case": "impact 失败",
+      "reportedClassName": "his_config_governance.pipeline.stages.ImpactStage",
+      "reportedActionDescription": "impact stage on BUNDLE item",
+      "reportedCausedBy": "HIS-CC-3101",
+      "relatedProperties": {
+        "qualified_name": "BUNDLE.OUTPATIENT.EXAMPLE_BUNDLE",
+        "kind": "BUNDLE",
+        "cycle": [
+          "BUNDLE.OUTPATIENT.EXAMPLE_BUNDLE",
+          "PRICE.OUTPATIENT.PRICE_A",
+          "BUNDLE.OUTPATIENT.EXAMPLE_BUNDLE"
+        ]
+      },
+      "caught": ""
+    },
+    {
+      "_case": "dryrun 接口不可达",
+      "reportedClassName": "his_config_governance.pipeline.stages.DryRunStage",
+      "reportedActionDescription": "dryrun stage on INTERFACE item",
+      "reportedCausedBy": "HIS-CC-9001",
+      "relatedProperties": {
+        "qualified_name": "INTERFACE.OUTPATIENT.EXAMPLE_IF_HIS_PRICE",
+        "kind": "INTERFACE",
+        "endpoint": "https://example.local/api/v1/price-items"
+      },
+      "caught": "ConnectionError: HIS_BASE_URL unreachable"
+    },
+    {
+      "_case": "apply 权限拒绝",
+      "reportedClassName": "his_config_governance.pipeline.stages.ApplyStage",
+      "reportedActionDescription": "apply stage on MAPPING item",
+      "reportedCausedBy": "HIS-CC-4103",
+      "relatedProperties": {
+        "qualified_name": "MAPPING.LOCAL.EXAMPLE_LIPID_PANEL",
+        "kind": "MAPPING",
+        "retry_count": 3
+      },
+      "caught": "PermissionError: write access denied"
+    }
+  ],
+  "_field_presence_checklist": [
+    "reportedClassName — string,非空",
+    "reportedActionDescription — string,非空",
+    "reportedCausedBy — string,匹配 regex ^HIS-CC-[0-9]{4}$",
+    "relatedProperties — object 或 array,可能为空对象但不能 null",
+    "caught — string,可能为空字符串(无原始异常时)"
+  ]
+}

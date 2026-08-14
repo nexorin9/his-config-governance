@@ -1,0 +1,55 @@
+# 医保对码（MAPPING）合规规则集
+#
+# MAPPING 是医保拒付申诉的核心证据;此规则集专盯"对码质量"——
+#   - 编码缺失 / 失效 / 长时间未复核 → 申诉批次无法成立
+#   - 对码名称与本地项目名不一致 → 飞检口径差
+# BLOCKER 触发即抛 ConfigChangeException。
+
+rules:
+  - code: MAP-REQ-001
+    severity: BLOCKER
+    field: insurance_code
+    check: required
+    message: "insurance_code 必填;缺失则医保无编码可用,医院侧全额垫付。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "医保办核对后补编码。"
+
+  - code: MAP-REQ-002
+    severity: BLOCKER
+    field: insurance_name
+    check: non_blank
+    message: "insurance_name 必填非空;飞检要求名称可读、对码与价表口径一致。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "医保办补名称(参考医保目录标准名称)。"
+
+  - code: MAP-REQ-003
+    severity: ERROR
+    field: his_code
+    check: required
+    message: "his_code 必填;缺则无法回溯到 HIS 价表项目。"
+    system_action: "写入审计 ERROR。"
+    user_action: "医保办核对本地项目编码。"
+
+  - code: MAP-REV-001
+    severity: WARN
+    field: last_reviewed_at
+    check: max_days_old:365
+    message: "对码超过 365 天未复核;飞检/医保抽查会标记为过期对码。"
+    system_action: "写入审计 WARN。"
+    user_action: "医保办季度复核计划重新排期。"
+
+  - code: MAP-REV-002
+    severity: BLOCKER
+    field: last_reviewed_by
+    check: non_blank
+    message: "last_reviewed_by 必填;申诉材料需明确责任人。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "医保办补复核人姓名/工号。"
+
+  - code: MAP-CAT-001
+    severity: WARN
+    field: insurance_code
+    check: pattern:^[A-Z0-9]{6,20}$
+    message: "insurance_code 应为大写字母+数字 6-20 位;非常规格式会增加人工核对成本。"
+    system_action: "写入审计 WARN。"
+    user_action: "医保办确认编码正确性(允许老旧编码保留原貌)。"

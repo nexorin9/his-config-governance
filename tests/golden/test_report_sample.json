@@ -1,0 +1,196 @@
+{
+  "audit_chain": [
+    {
+      "event_id": "0200b06a-7718-46dd-bd44-281955f88f91",
+      "message": "ConfigItem 已登记入类型注册中心",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T12:10:36.481546+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "event": "state_transition",
+        "item_code": "EXAMPLE_ABDOMEN_US",
+        "kind": "PRICE",
+        "to": "DRAFT",
+        "unit_price": 168.0
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "INFO",
+      "systemAction": "系统登记新价表到 CatalogTarget",
+      "userAction": "物价员提交价表变更"
+    },
+    {
+      "event_id": "be6f3309-24ea-4fa3-8fbd-882a755c8b20",
+      "message": "合规校验命中 BLOCKER 规则",
+      "messageId": "HIS-CC-2103",
+      "occurred_at": "2026-08-14T12:10:36.481717+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "ffdc": {
+          "caught": "ValueError: invalid type",
+          "relatedProperties": {
+            "item_code": "EXAMPLE_ABDOMEN_US",
+            "rule": "unit_price_type"
+          },
+          "reportedActionDescription": "compliance rule BLOCKER triggered",
+          "reportedCausedBy": "HIS-CC-2103",
+          "reportedClassName": "his_config_governance.pipeline.stages.ComplianceStage"
+        },
+        "kind": "PRICE"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "BLOCKER",
+      "systemAction": "合规校验发现 BLOCKER: unit_price 字段类型不符",
+      "userAction": "物价员修复 unit_price 数值后重提交"
+    },
+    {
+      "event_id": "8742e253-a2c7-42a1-9105-3d02e8b7f140",
+      "message": "合规校验通过",
+      "messageId": "HIS-CC-1102",
+      "occurred_at": "2026-08-14T12:10:36.481816+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "event": "state_transition",
+        "kind": "PRICE",
+        "to": "COMPLIANCE_OK"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "INFO",
+      "systemAction": "合规校验通过",
+      "userAction": "物价员确认合规"
+    },
+    {
+      "event_id": "76c751f9-ab48-4a09-9b94-fdfc3459fd8c",
+      "message": "检测到受影响项",
+      "messageId": "HIS-CC-3102",
+      "occurred_at": "2026-08-14T12:10:36.481829+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "event": "state_transition",
+        "impact_summary": {
+          "affected_count_charge_items": 2,
+          "affected_count_insurance_uploads": 2,
+          "affected_count_medical_orders": 1,
+          "affected_items": [
+            "MEDICAL_ORDER.OUTPATIENT.ABDOMEN_US",
+            "CHARGE.ABDOMEN_US.001",
+            "CHARGE.ABDOMEN_US.002",
+            "INSURANCE_UPLOAD.ABDOMEN_US.2026_08",
+            "INSURANCE_UPLOAD.ABDOMEN_US.2026_09"
+          ]
+        },
+        "kind": "PRICE",
+        "to": "IMPACT_OK"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "INFO",
+      "systemAction": "影响面分析: 5 项受影响",
+      "userAction": "物价员确认影响可接受"
+    },
+    {
+      "event_id": "1d6ba42c-5c80-42fc-a467-bb84a5c82512",
+      "message": "对账模拟通过",
+      "messageId": "HIS-CC-1104",
+      "occurred_at": "2026-08-14T12:10:36.481848+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "event": "state_transition",
+        "kind": "PRICE",
+        "to": "DRYRUN_OK"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "INFO",
+      "systemAction": "对账模拟通过",
+      "userAction": "物价员查看 diff 摘要"
+    },
+    {
+      "event_id": "ec468019-2ae9-4732-a693-646a9d6ae615",
+      "message": "等待人工确认",
+      "messageId": "HIS-CC-1105",
+      "occurred_at": "2026-08-14T12:10:36.481858+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "event": "state_transition",
+        "kind": "PRICE",
+        "to": "AWAITING_CONFIRM"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "AUDIT",
+      "systemAction": "等待医保办确认",
+      "userAction": "医保办审核员审查报告"
+    },
+    {
+      "event_id": "34344841-51e7-4017-8c14-9bc266971dcc",
+      "message": "人工确认通过",
+      "messageId": "HIS-CC-5102",
+      "occurred_at": "2026-08-14T12:10:36.481872+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "confirmed_by": "EXAMPLE_USER",
+        "event": "state_transition",
+        "kind": "PRICE",
+        "to": "APPLIED"
+      },
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "severity": "AUDIT",
+      "systemAction": "医保办确认通过",
+      "userAction": "医保办申诉岗点击确认"
+    }
+  ],
+  "audit_chain_size": 7,
+  "ffdc_records": [
+    {
+      "caught": "ValueError: invalid type",
+      "event_id": "be6f3309-24ea-4fa3-8fbd-882a755c8b20",
+      "messageId": "HIS-CC-2103",
+      "occurred_at": "2026-08-14T12:10:36.481717+00:00",
+      "relatedProperties": {
+        "item_code": "EXAMPLE_ABDOMEN_US",
+        "rule": "unit_price_type"
+      },
+      "reportedActionDescription": "compliance rule BLOCKER triggered",
+      "reportedCausedBy": "HIS-CC-2103",
+      "reportedClassName": "his_config_governance.pipeline.stages.ComplianceStage",
+      "severity": "BLOCKER"
+    }
+  ],
+  "five_w_one_h": {
+    "how": "DRAFT → COMPLIANCE_OK → IMPACT_OK → DRYRUN_OK → AWAITING_CONFIRM → APPLIED",
+    "what": "HIS-CC-1101: ConfigItem 已登记入类型注册中心 / HIS-CC-2103: 合规校验命中 BLOCKER 规则 / HIS-CC-1102: 合规校验通过 / HIS-CC-3102: 检测到受影响项 / HIS-CC-1104: 对账模拟通过 ...(+2 条)",
+    "when": {
+      "first_seen": "2026-08-14T12:10:36.481546+00:00",
+      "generated_at": "2026-08-14T12:10:36.482302+00:00",
+      "last_seen": "2026-08-14T12:10:36.481872+00:00"
+    },
+    "where": {
+      "kind": "PRICE",
+      "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+      "state": "APPLIED"
+    },
+    "who": "医保办申诉岗点击确认",
+    "why": "管线在 'compliance rule BLOCKER triggered' 阶段抛 ConfigChangeException(原因码 HIS-CC-2103);详见下方 FFDC 节。"
+  },
+  "generated_at": "2026-08-14T12:10:36.482302+00:00",
+  "impact_summary": {
+    "affected_count_charge_items": 2,
+    "affected_count_insurance_uploads": 2,
+    "affected_count_medical_orders": 1,
+    "affected_items": [
+      "MEDICAL_ORDER.OUTPATIENT.ABDOMEN_US",
+      "CHARGE.ABDOMEN_US.001",
+      "CHARGE.ABDOMEN_US.002",
+      "INSURANCE_UPLOAD.ABDOMEN_US.2026_08",
+      "INSURANCE_UPLOAD.ABDOMEN_US.2026_09"
+    ],
+    "available": true
+  },
+  "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+  "report_kind": "PRICE",
+  "state_machine_timeline": [
+    "DRAFT",
+    "COMPLIANCE_OK",
+    "IMPACT_OK",
+    "DRYRUN_OK",
+    "AWAITING_CONFIRM",
+    "APPLIED"
+  ]
+}

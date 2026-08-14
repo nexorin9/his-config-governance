@@ -1,0 +1,6 @@
+﻿qualified_name,event_id,parent_event_id,messageId,severity,message,systemAction,userAction,occurred_at,kind,state,ffdc_class
+DEMO.PRICE.EXAMPLE_LIPID,8fe19cdd-ec5d-4e51-8c94-dcc9475c0d0e,,HIS-CC-1101,INFO,state_transition -> COMPLIANCE_OK,"在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",信息科可在 ItemRegistry.lookup(<qualified_name>) 反查,2026-08-14T16:45:11.154925+00:00,,,
+DEMO.PRICE.EXAMPLE_LIPID,4d27e017-5a33-4084-9fbc-19648bfabaae,,HIS-CC-1101,INFO,state_transition -> IMPACT_OK,"在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",信息科可在 ItemRegistry.lookup(<qualified_name>) 反查,2026-08-14T16:45:11.155460+00:00,,,
+DEMO.PRICE.EXAMPLE_LIPID,a94fbfd2-a643-47da-93b1-db0755d97532,,HIS-CC-1101,INFO,state_transition -> DRYRUN_OK,"在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",信息科可在 ItemRegistry.lookup(<qualified_name>) 反查,2026-08-14T16:45:11.155523+00:00,,,
+DEMO.PRICE.EXAMPLE_LIPID,424e7bec-0839-4ec7-898e-5ca2d23fbd5e,,HIS-CC-1101,INFO,state_transition -> AWAITING_CONFIRM,"在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",信息科可在 ItemRegistry.lookup(<qualified_name>) 反查,2026-08-14T16:45:11.155546+00:00,,,
+DEMO.PRICE.EXAMPLE_LIPID,14317b69-eeb9-49e6-919c-5f529f4c67b8,,HIS-CC-1101,INFO,state_transition -> APPLIED,"在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",信息科可在 ItemRegistry.lookup(<qualified_name>) 反查,2026-08-14T16:45:11.155579+00:00,,,

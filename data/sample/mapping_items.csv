@@ -1,0 +1,6 @@
+his_code,insurance_code,insurance_name,last_reviewed_by,last_reviewed_at
+EXAMPLE_LIPID_PANEL,EXAMPLE_CODE_LIPID,EXAMPLE_医保编码-血脂四项,price-admin,2026-07-01
+EXAMPLE_ABDOMEN_US,EXAMPLE_CODE_ABDOMEN_US,EXAMPLE_医保编码-腹部超声,price-admin,2026-07-15
+EXAMPLE_CBC,EXAMPLE_CODE_CBC,EXAMPLE_医保编码-血常规,price-admin,2026-05-20
+EXAMPLE_CHEST_CT,EXAMPLE_CODE_CHEST_CT,EXAMPLE_医保编码-胸部CT,price-admin,2026-06-10
+EXAMPLE_ECG,EXAMPLE_CODE_ECG,EXAMPLE_医保编码-心电图,price-admin,2026-08-01

@@ -1,0 +1,1602 @@
+[
+  {
+    "interface_id": "BENCH_IF_0001",
+    "endpoint": "https://example.local/api/v1/bench-0001",
+    "schema_hash": "8e5c197d96a819e72c26cc5ab122560a5d1374ce000e638bfde06c852ba26090",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0002",
+    "endpoint": "https://example.local/api/v1/bench-0002",
+    "schema_hash": "e809f3c2611c227ffa47b492f1585b524df8fe8d9caad02ac946d1f52470de86",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0003",
+    "endpoint": "https://example.local/api/v1/bench-0003",
+    "schema_hash": "1173486e727236caea05a47b9e4894cb374c16968c8ef1ecd12772c7aeb7b1d8",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0004",
+    "endpoint": "https://example.local/api/v1/bench-0004",
+    "schema_hash": "528b256824152ce3d5f272761f1cecdf0a2d4dea5c0bacf2b6c498d145b73c74",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0005",
+    "endpoint": "https://example.local/api/v1/bench-0005",
+    "schema_hash": "ae2c9957d2ef15a553f16c9b3da95926a9a1077b636d5b244e744178074fc9a3",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0006",
+    "endpoint": "https://example.local/api/v1/bench-0006",
+    "schema_hash": "963a99b539ab92bdbef85c8cc77dc53ac94c98b72cadb1ccde18a7a2987c79d1",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0007",
+    "endpoint": "https://example.local/api/v1/bench-0007",
+    "schema_hash": "929202b01eecd65f952c80baf2f6f16ec5ea65886729c712f334c3e81f9f0451",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0008",
+    "endpoint": "https://example.local/api/v1/bench-0008",
+    "schema_hash": "82aa6a4b81f401adcf7409b120f584e8e1a4161552017d970bb3aacace22813c",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0009",
+    "endpoint": "https://example.local/api/v1/bench-0009",
+    "schema_hash": "058f20d79323f65b3f7bc3cdda836651f5e47487e1ca0a0e0abb8f3b43e19a32",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0010",
+    "endpoint": "https://example.local/api/v1/bench-0010",
+    "schema_hash": "71ca941249eca2c83ae0dce2059ce44632628caa2322161c9b04835b8bf203db",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0011",
+    "endpoint": "https://example.local/api/v1/bench-0011",
+    "schema_hash": "b6241690ccbbefd534979abf8147aca1e96efd3c2029c0679035a7bcc8e01294",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0012",
+    "endpoint": "https://example.local/api/v1/bench-0012",
+    "schema_hash": "0b94bc75c2f931cd5a39ebd394d9b0dd498239c8014b4bb6743387e0bf0ac214",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0013",
+    "endpoint": "https://example.local/api/v1/bench-0013",
+    "schema_hash": "1df6cdd4eb0d44ad563b1f56e04bc91d7a2656695333b097ec136d8192bf162f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0014",
+    "endpoint": "https://example.local/api/v1/bench-0014",
+    "schema_hash": "d3186a5b404825cf1a5c4d7c72c9eda4c819302e7876b7fc97095fe1fb3473d6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0015",
+    "endpoint": "https://example.local/api/v1/bench-0015",
+    "schema_hash": "aa0934b598d17f03b42708205be651e848e936596d29195a0ad1376e66c0faf9",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0016",
+    "endpoint": "https://example.local/api/v1/bench-0016",
+    "schema_hash": "acf8c6563c58a81dcf803ee9d4f08c5e4f0aa2897c328abc800fc60a19d85834",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0017",
+    "endpoint": "https://example.local/api/v1/bench-0017",
+    "schema_hash": "57c6cc37328cc9daead3bf368b901b09ba736c575134d35410644b4089bdb3d6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0018",
+    "endpoint": "https://example.local/api/v1/bench-0018",
+    "schema_hash": "242a4b2ece6fb7f0e3bd5c7fb85884bc58e26f82f100668370d708cc21b7a50b",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0019",
+    "endpoint": "https://example.local/api/v1/bench-0019",
+    "schema_hash": "df8424a3e89e312bd4adea776663899620fee7d4233536a22048f1fd9d4106f9",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0020",
+    "endpoint": "https://example.local/api/v1/bench-0020",
+    "schema_hash": "b8f7c5c319db41e8dc8ec37e59e860722c216edae56dbd1a81612c1df23feee6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0021",
+    "endpoint": "https://example.local/api/v1/bench-0021",
+    "schema_hash": "dc38e643dd4e02bd7b89f5559771abc5b998f5ed4d6531afe705ed105d52ecbe",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0022",
+    "endpoint": "https://example.local/api/v1/bench-0022",
+    "schema_hash": "1115e92827cc8a535eeaf209702f0e078eadc6ce046a0bdd30dc8f1a23baad0f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0023",
+    "endpoint": "https://example.local/api/v1/bench-0023",
+    "schema_hash": "6f9b5b6b7925bee23e950a68884f0512523eef583c9e98d5d8ce34b376c0cf10",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0024",
+    "endpoint": "https://example.local/api/v1/bench-0024",
+    "schema_hash": "08de19ff14502dfc002851c26dfd5a66db654be02ab18f4ffdc583ba39923312",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0025",
+    "endpoint": "https://example.local/api/v1/bench-0025",
+    "schema_hash": "09bc677c0c08a087f90a8440e326f81a623e547ffcfd50d34addfb7b20bdd5e8",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0026",
+    "endpoint": "https://example.local/api/v1/bench-0026",
+    "schema_hash": "04dfd47d790bf851a3579a03dbe3d0ccc53f9ef045aeffc2880bdb58b1cc49ec",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0027",
+    "endpoint": "https://example.local/api/v1/bench-0027",
+    "schema_hash": "edfa42d8e4aa56bf0db294947766b3019929e9575958a5e0208268dda0f4cddc",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0028",
+    "endpoint": "https://example.local/api/v1/bench-0028",
+    "schema_hash": "b9bd995f039da5357bed1643a83b01187c9efbeee1d2cff772cbfdf05725cf0d",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0029",
+    "endpoint": "https://example.local/api/v1/bench-0029",
+    "schema_hash": "d0f909eee47ff33a2356435163a9b6f7427a5da006216f1aaeda4f62cdbf8820",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0030",
+    "endpoint": "https://example.local/api/v1/bench-0030",
+    "schema_hash": "91a4e416a9f8616b8d857a2158d576eab2e32b8530ef3667566e3c9e88300955",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0031",
+    "endpoint": "https://example.local/api/v1/bench-0031",
+    "schema_hash": "1e5d5bd0ebe4f83b02efc5c829550e94125ff46568da835586fee7ae931b9c96",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0032",
+    "endpoint": "https://example.local/api/v1/bench-0032",
+    "schema_hash": "ecb1adfb077312547fffc0fab0037775ca80688ea15050c65d2f0064ecb9ad1a",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0033",
+    "endpoint": "https://example.local/api/v1/bench-0033",
+    "schema_hash": "6424e67d9477e09af7895652c47afe5fbd3ae24ac29e2ddfbc2a71ce5a59ad02",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0034",
+    "endpoint": "https://example.local/api/v1/bench-0034",
+    "schema_hash": "4f2fb7276376dd4aee0a5a80e0b7e80ba3b9b7f13e91265a4292e314b3eba80f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0035",
+    "endpoint": "https://example.local/api/v1/bench-0035",
+    "schema_hash": "10fad53999c296c3d8c47d5d5859bc47c6ffde703a1347b2548e8c96d29d48ad",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0036",
+    "endpoint": "https://example.local/api/v1/bench-0036",
+    "schema_hash": "05411914fcf55b16c6e54f2dfaa08e1b11a78dfd43b197141ce47ba9921106ef",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0037",
+    "endpoint": "https://example.local/api/v1/bench-0037",
+    "schema_hash": "ed0285dbdc29f733fdb5295960148b979f3b4bb3f66bd3300fc55da9fa7ce3a7",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0038",
+    "endpoint": "https://example.local/api/v1/bench-0038",
+    "schema_hash": "0c6b9e724d997c2c53bacf1366da1d52b1d934864856fcb70d49045696923519",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0039",
+    "endpoint": "https://example.local/api/v1/bench-0039",
+    "schema_hash": "376dd85b504af049ed589e3acaac730bfd132d6b66c00be2cc5ed7ad4353b692",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0040",
+    "endpoint": "https://example.local/api/v1/bench-0040",
+    "schema_hash": "688f64109f16fcf33a328645e8ff1804db57dc9b1a1d15774c0d8de1d7aa0503",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0041",
+    "endpoint": "https://example.local/api/v1/bench-0041",
+    "schema_hash": "f97ffe0ebb111bede35ed1ffd9d7023ed22f1d6267e84d93077fdb2ca52d91ab",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0042",
+    "endpoint": "https://example.local/api/v1/bench-0042",
+    "schema_hash": "1180ccbeb453eedaf8f3d873a94bb6804324f42cb12000c37d6bd45e4aabb642",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0043",
+    "endpoint": "https://example.local/api/v1/bench-0043",
+    "schema_hash": "8e9cc4dd1a9bc51cea2d735cd24b98879b816ee2503f1b1873f627b7269b1fc5",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0044",
+    "endpoint": "https://example.local/api/v1/bench-0044",
+    "schema_hash": "de2628b395167e3022bd81143e12f71b6386a76976ef299982f6189975346631",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0045",
+    "endpoint": "https://example.local/api/v1/bench-0045",
+    "schema_hash": "5133f2e3ae0f8cbe7d7db2b000ed8e6fc338e63f31170888a3cf6fad73dded03",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0046",
+    "endpoint": "https://example.local/api/v1/bench-0046",
+    "schema_hash": "5280e67d81d2550e80c7aa5dde88ea813277f5ecd98bf3df73b1c1f72f522309",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0047",
+    "endpoint": "https://example.local/api/v1/bench-0047",
+    "schema_hash": "8fe34e20be6d38e999dc922804b5a839d8a1394505f022f38de453e9e3afbaff",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0048",
+    "endpoint": "https://example.local/api/v1/bench-0048",
+    "schema_hash": "a730733250444aba0d6a0bfd79a8ffcb15696cbc64630ca0c20d193847a5b6f2",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0049",
+    "endpoint": "https://example.local/api/v1/bench-0049",
+    "schema_hash": "23b965fec24d81972059f3b5ffe52448df282671b5d37d702544c218f755a383",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0050",
+    "endpoint": "https://example.local/api/v1/bench-0050",
+    "schema_hash": "bf31cf9856b6dfee3e55ed16f582eca6c3fa6ee7e72cdb3235225d2c405b16e2",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0051",
+    "endpoint": "https://example.local/api/v1/bench-0051",
+    "schema_hash": "9a67502c3b90ff5ad55001c0a6d7b30e13c0cde081f03106da1e3a5ac89a5503",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0052",
+    "endpoint": "https://example.local/api/v1/bench-0052",
+    "schema_hash": "402fe28db520f2a07629fd2157c4b71d13b7e32d193b255a280e6c97b2abab6d",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0053",
+    "endpoint": "https://example.local/api/v1/bench-0053",
+    "schema_hash": "bae55e1b8edf1c2d26242c537653bf1099f8a2d7520e2d17a1dd4a5a499b3c9b",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0054",
+    "endpoint": "https://example.local/api/v1/bench-0054",
+    "schema_hash": "3e66ff2eca1e17643b7838d5d66b7c473eb6fa0aa8dc1fb824b286edb1e57ebd",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0055",
+    "endpoint": "https://example.local/api/v1/bench-0055",
+    "schema_hash": "63268805f73848bd48c1cb7855c7e47749afba260ffa3b0e228df0c60d39544b",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0056",
+    "endpoint": "https://example.local/api/v1/bench-0056",
+    "schema_hash": "354df543e355e33a68e0af34de6e67e6c0cb9618452889d6ca8a680b25fdef87",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0057",
+    "endpoint": "https://example.local/api/v1/bench-0057",
+    "schema_hash": "399268792cc5a0287023a4ce6bc5ae2b420112b38b828b3cb20cd4ee435dac2b",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0058",
+    "endpoint": "https://example.local/api/v1/bench-0058",
+    "schema_hash": "baccb1c08b3007daf84af8725dc1d467c111f821ec69166410a287dc2b576695",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0059",
+    "endpoint": "https://example.local/api/v1/bench-0059",
+    "schema_hash": "e3eed9a593e098168a582a3f33250f5f19d9301a5d4b100c8ede1ecceef48e22",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0060",
+    "endpoint": "https://example.local/api/v1/bench-0060",
+    "schema_hash": "b3fb77df54623f2e4d1e0bcc4dbe1f804e79f940dc5d98ba7c8ce7a79bc47c74",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0061",
+    "endpoint": "https://example.local/api/v1/bench-0061",
+    "schema_hash": "76944eadb9b0a99d51245787a37afc46c9e0285e6ff5180be12b710a99556ec5",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0062",
+    "endpoint": "https://example.local/api/v1/bench-0062",
+    "schema_hash": "d54cee9ba87a8a8bd29a0752203d11a928033b7fa1deeb3e80b0b134ccc78c2f",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0063",
+    "endpoint": "https://example.local/api/v1/bench-0063",
+    "schema_hash": "42fcefc3dbb55c5d00825758f126ec496f9aaca65730a118965fb82654a6ac4d",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0064",
+    "endpoint": "https://example.local/api/v1/bench-0064",
+    "schema_hash": "5522bc8de170a76379bd189759635aceffdabe259950422b4af5b39a3357856b",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0065",
+    "endpoint": "https://example.local/api/v1/bench-0065",
+    "schema_hash": "04186182a1c3dd8d9c54eed5eb0ae03d7b3164d581dabd82351d083c6f236449",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0066",
+    "endpoint": "https://example.local/api/v1/bench-0066",
+    "schema_hash": "049b79a6d60ab338ba2c8b2a1e990763f777996e57f283a8cdec2d67e14b92fc",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0067",
+    "endpoint": "https://example.local/api/v1/bench-0067",
+    "schema_hash": "aa03a2c20f7ba2867fc4f8ef63853316f99e9e0f827a667ac7d4791c1389f19b",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0068",
+    "endpoint": "https://example.local/api/v1/bench-0068",
+    "schema_hash": "cf1deec29ef3b5880c813eb1744c423a346c5c2b2831ea84b3b270f058e5a3f6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0069",
+    "endpoint": "https://example.local/api/v1/bench-0069",
+    "schema_hash": "efb484b2bc41c6eae2cfb4530a3832768984771b87f6be66b121c84eca8f0376",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0070",
+    "endpoint": "https://example.local/api/v1/bench-0070",
+    "schema_hash": "1fdc67a789a3fefdffe5cf54370f10b7113f98bac114673a82f175f9d6bbedab",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0071",
+    "endpoint": "https://example.local/api/v1/bench-0071",
+    "schema_hash": "9c7f41e07bb199ccc90a25520708c7421a5688700c32a34ce8bd1d1ac7dafaa8",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0072",
+    "endpoint": "https://example.local/api/v1/bench-0072",
+    "schema_hash": "f9b2244b7db07d73464eb74637e58c70e6f446f6c786da3bcd958b59922be060",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0073",
+    "endpoint": "https://example.local/api/v1/bench-0073",
+    "schema_hash": "a3fd95ff04882a24c42ca0da55649b335236e83fcddf35318c79a252f57991a1",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0074",
+    "endpoint": "https://example.local/api/v1/bench-0074",
+    "schema_hash": "f22896df01cb2e033f4cc732ce8299b9e29e1cc39ff5099e2b7b64f1b0b736ff",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0075",
+    "endpoint": "https://example.local/api/v1/bench-0075",
+    "schema_hash": "989d01051b6e2854ac27babe9d1861aa89aed95e47e13e21380e27af877c2897",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0076",
+    "endpoint": "https://example.local/api/v1/bench-0076",
+    "schema_hash": "832a5b7b4e4d9dcf101cb68f57df3f902c9572cae594da8fa8951936be430f70",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0077",
+    "endpoint": "https://example.local/api/v1/bench-0077",
+    "schema_hash": "f8e5b9810e4075cb33832890caf1f5ec6df8b620e86783ccaef4cb5cf016582a",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0078",
+    "endpoint": "https://example.local/api/v1/bench-0078",
+    "schema_hash": "cb322b439019505a4d7c5c5a1b5bdf2ae4093ebaea0761be1745976801cc6ec3",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0079",
+    "endpoint": "https://example.local/api/v1/bench-0079",
+    "schema_hash": "c1ad0b1fe72b104e786187c3ed1a8e28e091fd3b7f341d12972c37d0237a5949",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0080",
+    "endpoint": "https://example.local/api/v1/bench-0080",
+    "schema_hash": "1399b11996e0162c056f50efcd5dbe03a30207122125fc0c907ab8cc0a2bfaa2",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0081",
+    "endpoint": "https://example.local/api/v1/bench-0081",
+    "schema_hash": "ee81a151837c6dd5a66913da1215a80db334b1e7c827be307abc1d072c1af203",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0082",
+    "endpoint": "https://example.local/api/v1/bench-0082",
+    "schema_hash": "fbd4ff7ec9d8af9e9100304729a683080297acb7f89e5ce4521345b93468005f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0083",
+    "endpoint": "https://example.local/api/v1/bench-0083",
+    "schema_hash": "865105608f7668079a778c7513b1baff2d192c4bf5e32d1bc33b4ff91c61e659",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0084",
+    "endpoint": "https://example.local/api/v1/bench-0084",
+    "schema_hash": "5f199cbd1409ba963d2ea8c1cbc8f4ee4ea34d0f16d0eb8c9ceba5372412ec20",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0085",
+    "endpoint": "https://example.local/api/v1/bench-0085",
+    "schema_hash": "6da734007d09167357038edd0b831f0f634f6d0b14635e6a6bd6b55816a9188f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0086",
+    "endpoint": "https://example.local/api/v1/bench-0086",
+    "schema_hash": "48eb073c780e763d2457bc3403e2424ebd3b7b194bd060cecc53db527be142e4",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0087",
+    "endpoint": "https://example.local/api/v1/bench-0087",
+    "schema_hash": "d2cbc90bf381b7552342ac81207febc31eb5f7d83f0e35498bddc06f4825d318",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0088",
+    "endpoint": "https://example.local/api/v1/bench-0088",
+    "schema_hash": "91effbff8bc4082776d0b90af2bc0076dad0a6b7842000bbbf9525d63c3d6da4",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0089",
+    "endpoint": "https://example.local/api/v1/bench-0089",
+    "schema_hash": "bb350421b7482f68fc6103df74dc56859f7b17b50549da6e89f6dc99561a44c1",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0090",
+    "endpoint": "https://example.local/api/v1/bench-0090",
+    "schema_hash": "6fd9b19db3c53d2394a184912c1141d6313fcdf795a18cd77c53d4ecea5b5e35",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0091",
+    "endpoint": "https://example.local/api/v1/bench-0091",
+    "schema_hash": "3942eaf691ac2243bab5834b1fc55ac27cee3379c7226e8e33a5ca42854fc021",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0092",
+    "endpoint": "https://example.local/api/v1/bench-0092",
+    "schema_hash": "349e8134a04119f9291956a2acaf19ac78891077df76e2e86db4c79109e40c00",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0093",
+    "endpoint": "https://example.local/api/v1/bench-0093",
+    "schema_hash": "dd7fa9f633209a24aafdd5976421dc5efc35fe3148917d08c21062a737ffb37b",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0094",
+    "endpoint": "https://example.local/api/v1/bench-0094",
+    "schema_hash": "b69dffed1d1eb7bf395867d0e4389a03538a3a53e773f61a2b59abc27e715270",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0095",
+    "endpoint": "https://example.local/api/v1/bench-0095",
+    "schema_hash": "faec039e8345d96a3ee8a0944f133b2fcc75375c5ad76a269938e88507060d05",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0096",
+    "endpoint": "https://example.local/api/v1/bench-0096",
+    "schema_hash": "0e4ad10b9da858aa1b1e06ba8c8037541655a81938459378fdd66dc63d9cb16a",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0097",
+    "endpoint": "https://example.local/api/v1/bench-0097",
+    "schema_hash": "5bb551e76cc4ee60a37aa2464c0b8986cdf54d63a9ea4ab335f499c74ebca343",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0098",
+    "endpoint": "https://example.local/api/v1/bench-0098",
+    "schema_hash": "ddd4759a8f1ed6ff9133ac34a715202807a8272cdf4d6962baf1673fe2093c72",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0099",
+    "endpoint": "https://example.local/api/v1/bench-0099",
+    "schema_hash": "df936548c8cfa3c31c951894ea8d901f4204593ef45dfd9dc4724525cd561e8c",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0100",
+    "endpoint": "https://example.local/api/v1/bench-0100",
+    "schema_hash": "bbd9575c7a3b304003807f7a744573c32a42c15bf4f4862c74261ab86c61f401",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0101",
+    "endpoint": "https://example.local/api/v1/bench-0101",
+    "schema_hash": "1c4e953ae01e15e49223f3cae15801b1bcb5225849c7a781596f87c6b460693b",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0102",
+    "endpoint": "https://example.local/api/v1/bench-0102",
+    "schema_hash": "86a7b8f47fbce092657ea9fee2d904ab6e59bba87340dac71ef0e2ac7177180e",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0103",
+    "endpoint": "https://example.local/api/v1/bench-0103",
+    "schema_hash": "86b853cd04d8e3ab3a7b8a3f80d22a90009f7508ae0dc118874dc24ddae12677",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0104",
+    "endpoint": "https://example.local/api/v1/bench-0104",
+    "schema_hash": "5b5e91e517ac370466ba759bdd19856949d2acb85a9496a3f14cf2b718491671",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0105",
+    "endpoint": "https://example.local/api/v1/bench-0105",
+    "schema_hash": "802bf95bcd2232006fb75a93c6c7da6b10c4af5340ffd0ac0069c8380dcd112b",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0106",
+    "endpoint": "https://example.local/api/v1/bench-0106",
+    "schema_hash": "7a81e7be06d8a8cfb0900017ad247f647efc26da2fd44027459395331462cf7c",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0107",
+    "endpoint": "https://example.local/api/v1/bench-0107",
+    "schema_hash": "c6e43746bd34857defa097be0091d86b96cce751d021e9b724803afe0fc747ce",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0108",
+    "endpoint": "https://example.local/api/v1/bench-0108",
+    "schema_hash": "88f0ef5dc7da787c7844bb51de9125fb4005aadeb4f892c278311ffb935ddf66",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0109",
+    "endpoint": "https://example.local/api/v1/bench-0109",
+    "schema_hash": "d034c61902498c3a479dc5605eeb9ec309ab32a11a461198abf36ecda4f270e1",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0110",
+    "endpoint": "https://example.local/api/v1/bench-0110",
+    "schema_hash": "a8907fbee8b71e07d9a22d0cacc72d5e1e30f823bd2a59c7cd1f2b8925fb39c6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0111",
+    "endpoint": "https://example.local/api/v1/bench-0111",
+    "schema_hash": "e153f65e409a57915dc4aab7e04d519be244b73589c13480af0aafb702da0ab0",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0112",
+    "endpoint": "https://example.local/api/v1/bench-0112",
+    "schema_hash": "3b8b10ed9d91f148c3012536fff73a5a8ec4393bfd5c98529124491e6fa5490e",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0113",
+    "endpoint": "https://example.local/api/v1/bench-0113",
+    "schema_hash": "47b8a9bca5d71bc4c4dd86d4bc747578062f39eb6fa548fa8dd7ba6a89a05dc0",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0114",
+    "endpoint": "https://example.local/api/v1/bench-0114",
+    "schema_hash": "b8afd4e59faabd41cc5ecc3b7742c3fe53ef9ebbba63442dc91a26a5597492e9",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0115",
+    "endpoint": "https://example.local/api/v1/bench-0115",
+    "schema_hash": "2f5a78e396b8f7dece0d063a2afc94906906f3ae276e5d8e826a6b768a8a80dc",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0116",
+    "endpoint": "https://example.local/api/v1/bench-0116",
+    "schema_hash": "d38af90b381303e3cc8b11590bb150703863a3a2f956dba624c2dd6d651cad88",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0117",
+    "endpoint": "https://example.local/api/v1/bench-0117",
+    "schema_hash": "79abe0dd940e52599ad98d020d6af2aaa03127ae142d2665c7f15be94599b61b",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0118",
+    "endpoint": "https://example.local/api/v1/bench-0118",
+    "schema_hash": "c76ef082ceb80da973d9eb7fbbd86547949a56626fe08d57eed351f4c701f18b",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0119",
+    "endpoint": "https://example.local/api/v1/bench-0119",
+    "schema_hash": "a9f040c374fd323ee54ad14796104c58a791ce9dde00e4e64d0a7ba3353e00f3",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0120",
+    "endpoint": "https://example.local/api/v1/bench-0120",
+    "schema_hash": "7da67289438c1ae2dacd74a73f7c8ab1b48460b2434683bfa30545dde8538bea",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0121",
+    "endpoint": "https://example.local/api/v1/bench-0121",
+    "schema_hash": "05f9a9e74ee4f6fe8edb22973a82cab25d63351d2572a9ea80a7d0c44b70761c",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0122",
+    "endpoint": "https://example.local/api/v1/bench-0122",
+    "schema_hash": "c6dad32ee59c3a37276ae480ef5a7dd09e3ca3310f3b65d0fad775f3b86633b9",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0123",
+    "endpoint": "https://example.local/api/v1/bench-0123",
+    "schema_hash": "77295ed0ebd05ab1eae7921d1824ab344d03871bd96bf20267033fe99b5cb49e",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0124",
+    "endpoint": "https://example.local/api/v1/bench-0124",
+    "schema_hash": "c7d353a78e537133587c75b3bcfb0e3d7e39ef4282b77e51cdd46a3a109bb11c",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0125",
+    "endpoint": "https://example.local/api/v1/bench-0125",
+    "schema_hash": "12eb324ca8517928281650331faae860f66d21939a38a416ed07769965870113",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0126",
+    "endpoint": "https://example.local/api/v1/bench-0126",
+    "schema_hash": "594bf83569544ad7f235dfd814cf35c4076df4b84c4fbf56a6f458ada1313c3e",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0127",
+    "endpoint": "https://example.local/api/v1/bench-0127",
+    "schema_hash": "3995520b819ce07c1abe5799569a0aeddb5763531d808898e7cde05199294b26",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0128",
+    "endpoint": "https://example.local/api/v1/bench-0128",
+    "schema_hash": "a86aa50f1f0954355dcccc4f119ef0f2d8fc43cf9201b4cd2890ade13dc0b156",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0129",
+    "endpoint": "https://example.local/api/v1/bench-0129",
+    "schema_hash": "ffd7df340946f5fef7a77bd2dccece691b6e3810f143807da38b046d1ae7c683",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0130",
+    "endpoint": "https://example.local/api/v1/bench-0130",
+    "schema_hash": "8b2befe49dbf51f6dbe189aa7c77e8a14baee0dba3b57f45ca0793721a462a96",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0131",
+    "endpoint": "https://example.local/api/v1/bench-0131",
+    "schema_hash": "6cb6cb60d17309cd92865cc4067ff5101423f04dc256cf8f4d44d5c4657ecafa",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0132",
+    "endpoint": "https://example.local/api/v1/bench-0132",
+    "schema_hash": "de25ed99d3c8c377fc30008d5edeb80e6ac2e58d39eca3c5880c2ee55b485c1c",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0133",
+    "endpoint": "https://example.local/api/v1/bench-0133",
+    "schema_hash": "e3a053a3906c21609c11d973a5abd12baeef1b5a90cf37408e56808ac9923e94",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0134",
+    "endpoint": "https://example.local/api/v1/bench-0134",
+    "schema_hash": "7173a55d1e45aa8500d9d0281e77c10392923734f0a1b1663e59f335497f6276",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0135",
+    "endpoint": "https://example.local/api/v1/bench-0135",
+    "schema_hash": "b8bb0fb488d38e6e67e5405d9b562ef658d2fc4b8d4f6e45948d91a432ebdb1d",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0136",
+    "endpoint": "https://example.local/api/v1/bench-0136",
+    "schema_hash": "ec43bd0d41ea24dee1dd4ed217a78291a5d2a936997237b9e8642faaf75fc052",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0137",
+    "endpoint": "https://example.local/api/v1/bench-0137",
+    "schema_hash": "fc810f73dd0836b4bf9896c86f1b47c3830512fe892e9f149bf9366d8d0bd454",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0138",
+    "endpoint": "https://example.local/api/v1/bench-0138",
+    "schema_hash": "1ecd6f542b1d26d549842219d0e72b390735aeb3cf685f90006f67693114d2c8",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0139",
+    "endpoint": "https://example.local/api/v1/bench-0139",
+    "schema_hash": "9cf41bafbd51d02e6d1eb2e0d8031ebde5873d00add507dbcb3c07c0eef30cc1",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0140",
+    "endpoint": "https://example.local/api/v1/bench-0140",
+    "schema_hash": "f37b2667c6424e46ed3f709bda835648003c951d692c2d380825c235a4895643",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0141",
+    "endpoint": "https://example.local/api/v1/bench-0141",
+    "schema_hash": "b1912095638ba97be1f8dade9be6da699d2763cc9f7b3801376a4c63ff2d246c",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0142",
+    "endpoint": "https://example.local/api/v1/bench-0142",
+    "schema_hash": "1494fa703bfb0d80fc5223871218aec5ab0a2d7cd16285eebf20587114b76c9f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0143",
+    "endpoint": "https://example.local/api/v1/bench-0143",
+    "schema_hash": "02df49fe6b39c1bcaa9f630802cec3d0faa5ace7c6f652b933d7844dd70cd7f5",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0144",
+    "endpoint": "https://example.local/api/v1/bench-0144",
+    "schema_hash": "f253a587b1b49e34dcd6e220573399003454c3f454f33c4f7bfe21587dd7d478",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0145",
+    "endpoint": "https://example.local/api/v1/bench-0145",
+    "schema_hash": "4a7975d9e992a7e687c2245678b7b3425d356ba777f4309af7b5dc4f94a2f11a",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0146",
+    "endpoint": "https://example.local/api/v1/bench-0146",
+    "schema_hash": "0712fa6498521c42dae8ee289ff9073fdc84f580c4f78d94285c7a32b4c1ef5e",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0147",
+    "endpoint": "https://example.local/api/v1/bench-0147",
+    "schema_hash": "0405aeb9eebbb115efae54a69e306574a5b2544fb8693acd0d36cdbfdb23e727",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0148",
+    "endpoint": "https://example.local/api/v1/bench-0148",
+    "schema_hash": "d594dcb4f464cc1771da166b6245ea3286adf8861ef5a8ee7ea61ebc7bb9aaa6",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0149",
+    "endpoint": "https://example.local/api/v1/bench-0149",
+    "schema_hash": "856bd9292b1bb954040bfddf7ef28ddeeb0e4e653ed7ff4c2f7f4b76cf094850",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0150",
+    "endpoint": "https://example.local/api/v1/bench-0150",
+    "schema_hash": "806565b7d406edf6e1cbc977c2b440e3673730b9e70ec4fad135c68dea04f3f9",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0151",
+    "endpoint": "https://example.local/api/v1/bench-0151",
+    "schema_hash": "afab2f9062fc1d3edaf472b63b8b5a3fc70332bcd46c1cb5052e7700f9b430a1",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0152",
+    "endpoint": "https://example.local/api/v1/bench-0152",
+    "schema_hash": "525358cb8575b46887f09fc2c53418c971878570553bf5664f1070a19fe6d3b4",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0153",
+    "endpoint": "https://example.local/api/v1/bench-0153",
+    "schema_hash": "9effeda6cbd1d0679764260174e249642f7e032a66e7c0866033749628d0fd9f",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0154",
+    "endpoint": "https://example.local/api/v1/bench-0154",
+    "schema_hash": "b09e96f32fa85f3209b4d2d15d935aa09511c73f926ee22e200514914569fff8",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0155",
+    "endpoint": "https://example.local/api/v1/bench-0155",
+    "schema_hash": "5664c8b90ea2be945bea623e155d5c0dd7bd8b136eb4626322b2d758deba3f6f",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0156",
+    "endpoint": "https://example.local/api/v1/bench-0156",
+    "schema_hash": "9ac5eef2134a40d1061accef405f53372b9deba09a3f00f2e61190ebe350c7a5",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0157",
+    "endpoint": "https://example.local/api/v1/bench-0157",
+    "schema_hash": "b70d496b035cf9a0c2e55387841cfcecffdfc4461db63602a4ddba7e8a26047c",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0158",
+    "endpoint": "https://example.local/api/v1/bench-0158",
+    "schema_hash": "f2931862371b90b595839d27ad311eec20bb92844ff450f912a35c5f49ffe61b",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0159",
+    "endpoint": "https://example.local/api/v1/bench-0159",
+    "schema_hash": "6c4bcece1ce790ba0eb615faf084288d683f609974c65b020dafc2b54f91c494",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0160",
+    "endpoint": "https://example.local/api/v1/bench-0160",
+    "schema_hash": "56d7aea23c040364d39f9454b9c17a5fa618f5f9b521961e3751a5c6327c29f0",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0161",
+    "endpoint": "https://example.local/api/v1/bench-0161",
+    "schema_hash": "64276a58783b466bbae7fbf708bbb68f6670c7a6b891ed5480ff964ef48033b5",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0162",
+    "endpoint": "https://example.local/api/v1/bench-0162",
+    "schema_hash": "68ce10d9ff94e1fa97601bc65b3aef569d2e89c664757df6c4a537a169a2f855",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0163",
+    "endpoint": "https://example.local/api/v1/bench-0163",
+    "schema_hash": "442f1c52baf4f629251298b5e1e9380d1ef30736eb90ffbe050e5e24a3f35b28",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0164",
+    "endpoint": "https://example.local/api/v1/bench-0164",
+    "schema_hash": "38a04bc16b71a58df41800d70a8238da9aa4ecd3fc62d35921a8a43a0d0a2952",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0165",
+    "endpoint": "https://example.local/api/v1/bench-0165",
+    "schema_hash": "5ca37ad16163c154f6b9d7983fbeaa67011bdfec74c6fe3bad0f28685e7ae184",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0166",
+    "endpoint": "https://example.local/api/v1/bench-0166",
+    "schema_hash": "96871a1252bef6136ce7cc90ceea4af6159eb8f340b03c20cb0dbb711767455f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0167",
+    "endpoint": "https://example.local/api/v1/bench-0167",
+    "schema_hash": "d2e4b47e536f07fceda1d7a7b69e6b27f47220e8fe058e2208ceb1c6b664e6c6",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0168",
+    "endpoint": "https://example.local/api/v1/bench-0168",
+    "schema_hash": "566f11b96d1126cb7df10f4ff77f3a5bc3a6d922883e10098cec3269bcdda254",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0169",
+    "endpoint": "https://example.local/api/v1/bench-0169",
+    "schema_hash": "66843526b45c67ef7be7a0b631f9a16fc80dcd7a5f1b426530108d37281eaa13",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0170",
+    "endpoint": "https://example.local/api/v1/bench-0170",
+    "schema_hash": "a2ec9664d11fd81ce68cdd4ce9265128abee917e1da274ffffd6318c5399713d",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0171",
+    "endpoint": "https://example.local/api/v1/bench-0171",
+    "schema_hash": "145d38421fd1f26dec81684e393e8c1a26d63c137af14dbdbbd22471dae6964a",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0172",
+    "endpoint": "https://example.local/api/v1/bench-0172",
+    "schema_hash": "a42d6ebe7c4c6693268b6af2ef2325b34b71155f0eed63788e1efca372c8b033",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0173",
+    "endpoint": "https://example.local/api/v1/bench-0173",
+    "schema_hash": "fc877dfc87468e89fcfcc490467189bb7a6ec2f8172ccca02b5254be6c1384e5",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0174",
+    "endpoint": "https://example.local/api/v1/bench-0174",
+    "schema_hash": "ee6c648bac69961fd365fb7a69baafe10f8c8c7cce35726cd5ff23185459b067",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0175",
+    "endpoint": "https://example.local/api/v1/bench-0175",
+    "schema_hash": "f5cefb49e9135470c84fc4ba12fa4a2d299ba5c41d083907a57e20814c2e821f",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0176",
+    "endpoint": "https://example.local/api/v1/bench-0176",
+    "schema_hash": "7aa3ffd49961a65d24d0b9655193680c87588c4d55a7b3d185b29a5139c3b3bb",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0177",
+    "endpoint": "https://example.local/api/v1/bench-0177",
+    "schema_hash": "cb11b4d6ba88e03df470a8f65671eaff84a8bdb85654e5d9b6738242cbef9335",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0178",
+    "endpoint": "https://example.local/api/v1/bench-0178",
+    "schema_hash": "f0930b8555f2008595ac9742e17dfbcc05c7ad66b500fb1a5cd4a4c6e143a76a",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0179",
+    "endpoint": "https://example.local/api/v1/bench-0179",
+    "schema_hash": "5a639e07c77bd930cacb4822741f230effef829b940ba35973fc1a97fc2fbf60",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0180",
+    "endpoint": "https://example.local/api/v1/bench-0180",
+    "schema_hash": "f1add626754c2bc100cc2ed850d19a28b771ea7c50faad67d56e0b8540e1d072",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0181",
+    "endpoint": "https://example.local/api/v1/bench-0181",
+    "schema_hash": "9c924182c0cb442b69d2e0742d63bd721834b80be8d4e3beb82cf828479569bd",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0182",
+    "endpoint": "https://example.local/api/v1/bench-0182",
+    "schema_hash": "b630e202c59a956a4b4870348407741fba09abc2ac4f3137bae97b7f0379c697",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0183",
+    "endpoint": "https://example.local/api/v1/bench-0183",
+    "schema_hash": "4cb0fefe24d074196a3ce2181a00f5ea49083d83a1bd6233e68aa1dd4e5cbec4",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0184",
+    "endpoint": "https://example.local/api/v1/bench-0184",
+    "schema_hash": "f4da40de4ed771083c039b1bc749bcca24543cb661dd1e9827720dc4130b1f36",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0185",
+    "endpoint": "https://example.local/api/v1/bench-0185",
+    "schema_hash": "86e6bf1ddbf01a168caed2417db5dcfb5713a3ce5cc27084263593a6524b1446",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0186",
+    "endpoint": "https://example.local/api/v1/bench-0186",
+    "schema_hash": "0f3c1744e873410a6789783040b2239e791a0028ec687638da5e73948154e3a8",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0187",
+    "endpoint": "https://example.local/api/v1/bench-0187",
+    "schema_hash": "341b19c30610310e78709fdf13df26fba3a78443a2921afe68f5ff8c86b5c9c0",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0188",
+    "endpoint": "https://example.local/api/v1/bench-0188",
+    "schema_hash": "3df2096f3761d6871c665778e7bef9ebf63acde36720cad5eac725b7666ea61e",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0189",
+    "endpoint": "https://example.local/api/v1/bench-0189",
+    "schema_hash": "32a2ae9ad09dd2203f840ed6efe0f3cc6f82871cb002aa4d02d45bd8543906ea",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0190",
+    "endpoint": "https://example.local/api/v1/bench-0190",
+    "schema_hash": "4ffc76131797ad22168d63c1072bc7985fa07644ec8b6f9a8cea50f9da2ed629",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0191",
+    "endpoint": "https://example.local/api/v1/bench-0191",
+    "schema_hash": "768531747394a23b8e4d42feda1613ad61df42bc1e89b865f36bade073c62552",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0192",
+    "endpoint": "https://example.local/api/v1/bench-0192",
+    "schema_hash": "20b8bf983f00b6b8c721db202f8c1f87974ec03c0383843156030611ad40ef72",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0193",
+    "endpoint": "https://example.local/api/v1/bench-0193",
+    "schema_hash": "b92df1a46f763729b95753c2c2d3690ee2841214ed7757030a153213b0f0243c",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0194",
+    "endpoint": "https://example.local/api/v1/bench-0194",
+    "schema_hash": "4994d818ada9c2a10d1789e41b79d03a8570f15f8e5c17d5f997b902ba3d81fe",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0195",
+    "endpoint": "https://example.local/api/v1/bench-0195",
+    "schema_hash": "72b1526e47a069b65467a2c442cf91374bbf4029e5e86ad066434efd81dc504a",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0196",
+    "endpoint": "https://example.local/api/v1/bench-0196",
+    "schema_hash": "35582cb6430af59323db5e6dc557d1cf64765e0d5b5a7ef3c38c871bb8d06a79",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0197",
+    "endpoint": "https://example.local/api/v1/bench-0197",
+    "schema_hash": "37260591da779bfb96dba1a3289e8cab6f147e0e98f678dc682feaaef44ee135",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0198",
+    "endpoint": "https://example.local/api/v1/bench-0198",
+    "schema_hash": "08a0abd66dcb7bc29c9220a45723e3e9b3ca68d1c87f101003af4f7dd3415016",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0199",
+    "endpoint": "https://example.local/api/v1/bench-0199",
+    "schema_hash": "72a54c60eee01dc0f8363a98dba3e732f2f2bb30a3f50882f88a957a057dc0cb",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "BENCH_IF_0200",
+    "endpoint": "https://example.local/api/v1/bench-0200",
+    "schema_hash": "fbc4605892c5183d423602834cee71a917c810bbde01bc6d3bb32cc27298010d",
+    "vendor": "EXAMPLE_VENDOR_C",
+    "owner": "price-admin",
+    "last_verified_at": "2026-08-01"
+  }
+]

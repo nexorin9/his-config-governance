@@ -1,0 +1,105 @@
+{
+  "audit_chain": [
+    {
+      "event_id": "8fe19cdd-ec5d-4e51-8c94-dcc9475c0d0e",
+      "message": "state_transition -> COMPLIANCE_OK",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T16:45:11.154925+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "new_state": "COMPLIANCE_OK"
+      },
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "severity": "INFO",
+      "systemAction": "在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",
+      "userAction": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查"
+    },
+    {
+      "event_id": "4d27e017-5a33-4084-9fbc-19648bfabaae",
+      "message": "state_transition -> IMPACT_OK",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T16:45:11.155460+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "new_state": "IMPACT_OK"
+      },
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "severity": "INFO",
+      "systemAction": "在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",
+      "userAction": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查"
+    },
+    {
+      "event_id": "a94fbfd2-a643-47da-93b1-db0755d97532",
+      "message": "state_transition -> DRYRUN_OK",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T16:45:11.155523+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "new_state": "DRYRUN_OK"
+      },
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "severity": "INFO",
+      "systemAction": "在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",
+      "userAction": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查"
+    },
+    {
+      "event_id": "424e7bec-0839-4ec7-898e-5ca2d23fbd5e",
+      "message": "state_transition -> AWAITING_CONFIRM",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T16:45:11.155546+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "new_state": "AWAITING_CONFIRM"
+      },
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "severity": "INFO",
+      "systemAction": "在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",
+      "userAction": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查"
+    },
+    {
+      "event_id": "14317b69-eeb9-49e6-919c-5f529f4c67b8",
+      "message": "state_transition -> APPLIED",
+      "messageId": "HIS-CC-1101",
+      "occurred_at": "2026-08-14T16:45:11.155579+00:00",
+      "parent_event_id": null,
+      "properties": {
+        "new_state": "APPLIED"
+      },
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "severity": "INFO",
+      "systemAction": "在 ItemRegistry 创建一条记录,qualified_name 持久化为稳定键",
+      "userAction": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查"
+    }
+  ],
+  "audit_chain_size": 5,
+  "dryrun_result": {},
+  "ffdc_records": [],
+  "five_w_one_h": {
+    "how": "未跑过治理管线",
+    "what": "HIS-CC-1101: state_transition -> COMPLIANCE_OK / HIS-CC-1101: state_transition -> IMPACT_OK / HIS-CC-1101: state_transition -> DRYRUN_OK / HIS-CC-1101: state_transition -> AWAITING_CONFIRM / HIS-CC-1101: state_transition -> APPLIED",
+    "when": {
+      "first_seen": "2026-08-14T16:45:11.154925+00:00",
+      "generated_at": "2026-08-14T16:45:11.185328+00:00",
+      "last_seen": "2026-08-14T16:45:11.155579+00:00"
+    },
+    "where": {
+      "kind": null,
+      "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+      "state": null
+    },
+    "who": "信息科可在 ItemRegistry.lookup(<qualified_name>) 反查",
+    "why": "业务触发或周期扫描发现变更;具体 message 详见审计链"
+  },
+  "generated_at": "2026-08-14T16:45:11.185328+00:00",
+  "impact_summary": {
+    "affected_count_charge_items": 0,
+    "affected_count_insurance_uploads": 0,
+    "affected_count_medical_orders": 0,
+    "affected_items": [],
+    "available": false
+  },
+  "qualified_name": "DEMO.PRICE.EXAMPLE_LIPID",
+  "report_kind": null,
+  "schema_version": "1.0.0",
+  "state_machine_timeline": []
+}

@@ -1,0 +1,55 @@
+# 套餐（BUNDLE）合规规则集
+#
+# 套餐通常是若干收费项的打包;风险在于:
+#   - 子项为空 / 重复 → 计费异常
+#   - 缺生效日期 → 财务无法对账
+#   - 套餐内出现价表未登记项目 → 飞检口径不一致
+
+rules:
+  - code: BND-REQ-001
+    severity: BLOCKER
+    field: items
+    check: required
+    message: "items 必填;套餐必须包含至少一个收费项。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "物价员补套餐内收费项清单。"
+
+  - code: BND-REQ-002
+    severity: BLOCKER
+    field: items
+    check: min_items:1
+    message: "items 至少 1 条;空套餐视为无效配置。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "物价员至少添加 1 条收费项。"
+
+  - code: BND-REQ-003
+    severity: ERROR
+    field: effective_from
+    check: required
+    message: "effective_from 必填;套餐生效日缺失将无法对账。"
+    system_action: "写入审计 ERROR。"
+    user_action: "物价员补生效日期。"
+
+  - code: BND-DUP-001
+    severity: WARN
+    field: items
+    check: no_duplicate_codes
+    message: "items 包含重复项目编码;计价时会重复累加,触发患者投诉。"
+    system_action: "写入审计 WARN。"
+    user_action: "物价员合并/删除重复条目。"
+
+  - code: BND-CST-001
+    severity: WARN
+    field: bundle_price
+    check: non_negative
+    message: "bundle_price 应 ≥ 0;负价套餐通常意味着录入错误。"
+    system_action: "写入审计 WARN。"
+    user_action: "物价员核对打包价。"
+
+  - code: BND-CAT-001
+    severity: BLOCKER
+    field: bundle_code
+    check: non_blank
+    message: "bundle_code 必填;HIS 套餐主键缺失将导致医嘱无法开立。"
+    system_action: "写入审计 BLOCKER。"
+    user_action: "物价员补套餐编码。"

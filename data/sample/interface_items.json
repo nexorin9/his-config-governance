@@ -1,0 +1,26 @@
+[
+  {
+    "interface_id": "EXAMPLE_IF_HIS_PRICE",
+    "endpoint": "https://example.local/api/v1/price-items",
+    "schema_hash": "EXAMPLE_HASH_PRICE_001",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  },
+  {
+    "interface_id": "EXAMPLE_IF_MEDICARE_MAPPING",
+    "endpoint": "https://example.local/api/v1/medicare-mapping",
+    "schema_hash": "EXAMPLE_HASH_MAPPING_002",
+    "vendor": "EXAMPLE_VENDOR_B",
+    "owner": "medicare-team",
+    "last_verified_at": "2026-08-12"
+  },
+  {
+    "interface_id": "EXAMPLE_IF_BUNDLE",
+    "endpoint": "https://example.local/api/v1/bundle-items",
+    "schema_hash": "EXAMPLE_HASH_BUNDLE_003",
+    "vendor": "EXAMPLE_VENDOR_A",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-05"
+  }
+]

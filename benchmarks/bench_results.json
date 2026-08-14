@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-08-14T16:45:26Z",
+  "config": {
+    "items_total": 1700,
+    "price_items": 1000,
+    "mapping_items": 500,
+    "interface_items": 200
+  },
+  "performance": {
+    "elapsed_seconds": 1.1782,
+    "pipeline_throughput_per_minute": 86573.68,
+    "memory_peak_bytes": 9380521,
+    "memory_current_bytes": 9217041
+  },
+  "results": {
+    "pipeline_success": 1700,
+    "pipeline_failures": 0,
+    "throughput_failed_first_attempt": 0
+  },
+  "supervisor": {
+    "dedup_trial_total": 200,
+    "dedup_trial_skipped": 200,
+    "supervisor_dedup_ratio": 1.0
+  },
+  "state_transition_distribution": {
+    "DRAFT": 1700
+  },
+  "audit_chain": {
+    "size": 8500,
+    "event_id_unique": true,
+    "message_id_count": 8500,
+    "catalog_count": 45
+  },
+  "integrity": {
+    "illegal_transitions": 0,
+    "pipeline_failures_sample": []
+  }
+}

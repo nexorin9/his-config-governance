@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "kind": "MAPPING",
+  "title": "HIS 医保对码字段契约",
+  "description": "医保对码 (MAPPING) 的字段契约。HIS 项目 ↔ 医保编码的对照关系。real_client.fetch_mapping_item 返回结构以此为准。",
+  "schema_version": "1.0.0",
+  "qualified_name_field": "his_code",
+  "fields": [
+    {
+      "name": "his_code",
+      "type": "string",
+      "required": true,
+      "description": "院内 HIS 项目编码;作为 ConfigItem.qualified_name 来源。",
+      "pattern": "^[A-Z0-9_.-]+$"
+    },
+    {
+      "name": "insurance_code",
+      "type": "string",
+      "required": true,
+      "description": "医保编码;空字符串或 null 表示未对码。"
+    },
+    {
+      "name": "insurance_name",
+      "type": "string",
+      "required": true,
+      "description": "医保侧的官方名称。"
+    },
+    {
+      "name": "last_reviewed_by",
+      "type": "string",
+      "required": true,
+      "description": "最近一次复核人员工号 / 用户名;用于审计链 user_id 字段。"
+    },
+    {
+      "name": "last_reviewed_at",
+      "type": "string",
+      "required": true,
+      "format": "date",
+      "description": "最近一次复核日期 (YYYY-MM-DD);超过 365 天视为待复核。"
+    }
+  ],
+  "example_payload": {
+    "his_code": "EXAMPLE_HIS_001",
+    "insurance_code": "EXAMPLE_CODE_001",
+    "insurance_name": "示例医保项",
+    "last_reviewed_by": "price-admin",
+    "last_reviewed_at": "2026-07-01"
+  }
+}

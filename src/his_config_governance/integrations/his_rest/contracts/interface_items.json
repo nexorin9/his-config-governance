@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "kind": "INTERFACE",
+  "title": "HIS 接口契约元数据",
+  "description": "HIS / 医保平台 / 套餐 等外部接口 (INTERFACE) 的字段契约。描述接口的端点、schema 哈希、归属与最近验证时间。real_client.verify_interface 返回结构以此为准。",
+  "schema_version": "1.0.0",
+  "qualified_name_field": "interface_id",
+  "fields": [
+    {
+      "name": "interface_id",
+      "type": "string",
+      "required": true,
+      "description": "接口唯一标识;作为 ConfigItem.qualified_name 来源。",
+      "pattern": "^[A-Z0-9_.-]+$"
+    },
+    {
+      "name": "endpoint",
+      "type": "string",
+      "required": true,
+      "format": "uri",
+      "description": "外部接口 URL — https://example.local/api/xxx 形态。"
+    },
+    {
+      "name": "schema_hash",
+      "type": "string",
+      "required": true,
+      "description": "接口返回体的 schema 哈希(SHA-256 截断或厂商自定义);用于检测返回值结构是否被外部悄悄变更。"
+    },
+    {
+      "name": "vendor",
+      "type": "string",
+      "required": true,
+      "description": "接口提供方(厂商 / 业务系统);用于影响面分析中的跨厂商追踪。"
+    },
+    {
+      "name": "owner",
+      "type": "string",
+      "required": true,
+      "description": "院内归口部门 / 负责人;用于审计链 user_id 字段。"
+    },
+    {
+      "name": "last_verified_at",
+      "type": "string",
+      "required": true,
+      "format": "date",
+      "description": "最近一次接口验证日期 (YYYY-MM-DD);超过 90 天视为待复核。"
+    }
+  ],
+  "example_payload": {
+    "interface_id": "EXAMPLE_IF_001",
+    "endpoint": "https://example.local/api/v1/price-items",
+    "schema_hash": "EXAMPLE_HASH_001",
+    "vendor": "EXAMPLE_VENDOR",
+    "owner": "it-ops",
+    "last_verified_at": "2026-08-01"
+  }
+}

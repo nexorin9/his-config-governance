@@ -1,0 +1,111 @@
+{
+  "_doc": "审计链样例 golden —— 一条 PRICE 配置项从 DRAFT 到 APPLIED 的完整审计链。messageId 编号遵循 HIS-CC-NNNN 命名空间,五要素(messageId / severity / message / systemAction / userAction)齐。来源:HisAuditCode 枚举 + audit_log.write_audit。",
+  "_code_format": {
+    "prefix": "HIS-CC-",
+    "ranges": {
+      "11xx": "配置项注册 + 状态推进 INFO",
+      "12xx": "审计 / 周期监督 INFO",
+      "21xx": "合规校验 severity",
+      "31xx": "影响面分析 INFO/WARN",
+      "41xx": "对账模拟 / 写回",
+      "51xx": "人工确认 / 撤回",
+      "61xx": "重试 / 退避",
+      "71xx": "监督器调度",
+      "81xx": "审计写入失败",
+      "91xx": "集成层(接口/医保)错误"
+    }
+  },
+  "_five_elements_checklist": [
+    "messageId — HIS-CC-NNNN 编号,全局唯一",
+    "severity — INFO / WARN / ERROR / BLOCKER / AUDIT 之一",
+    "message — 人类可读描述,中文",
+    "systemAction — 系统自动处理动作",
+    "userAction — 提示用户下一步动作"
+  ],
+  "audit_chain_for_PRICE_ABDOMEN_US": {
+    "qualified_name": "PRICE.OUTPATIENT.EXAMPLE_ABDOMEN_US",
+    "kind": "PRICE",
+    "final_state": "APPLIED",
+    "chain_size": 7,
+    "entries": [
+      {
+        "_stage": "register",
+        "event_id": "0200b06a-7718-46dd-bd44-281955f88f91",
+        "parent_event_id": null,
+        "messageId": "HIS-CC-1101",
+        "severity": "INFO",
+        "message": "ConfigItem 已登记入类型注册中心",
+        "systemAction": "系统登记新价表到 CatalogTarget",
+        "userAction": "物价员提交价表变更"
+      },
+      {
+        "_stage": "compliance",
+        "event_id": "8742e253-a2c7-42a1-9105-3d02e8b7f140",
+        "parent_event_id": "0200b06a-7718-46dd-bd44-281955f88f91",
+        "messageId": "HIS-CC-1102",
+        "severity": "INFO",
+        "message": "合规校验通过",
+        "systemAction": "合规校验通过",
+        "userAction": "物价员确认合规"
+      },
+      {
+        "_stage": "impact",
+        "event_id": "76c751f9-d6c1-4d33-9b27-91f6a8a32a1d",
+        "parent_event_id": "8742e253-a2c7-42a1-9105-3d02e8b7f140",
+        "messageId": "HIS-CC-3102",
+        "severity": "INFO",
+        "message": "检测到受影响项",
+        "systemAction": "依赖图扫描完成",
+        "userAction": "信息科确认影响面"
+      },
+      {
+        "_stage": "dryrun",
+        "event_id": "1d6ba42c-f3a4-4fa9-83f0-2c1c8e0b1a2c",
+        "parent_event_id": "76c751f9-d6c1-4d33-9b27-91f6a8a32a1d",
+        "messageId": "HIS-CC-1104",
+        "severity": "INFO",
+        "message": "对账模拟通过",
+        "systemAction": "stub_client 试拉与本地 diff 完成",
+        "userAction": "物价员确认对账差异可接受"
+      },
+      {
+        "_stage": "awaiting_confirm",
+        "event_id": "ec468019-87c1-4da0-b3a4-7d6f4a8b3d2a",
+        "parent_event_id": "1d6ba42c-f3a4-4fa9-83f0-2c1c8e0b1a2c",
+        "messageId": "HIS-CC-1105",
+        "severity": "AUDIT",
+        "message": "等待人工确认",
+        "systemAction": "状态锁在 AWAITING_CONFIRM,等待 confirm_callback",
+        "userAction": "物价员或医保办在 CLI/API 点确认"
+      },
+      {
+        "_stage": "apply",
+        "event_id": "34344841-3a3b-4c3a-9b27-4a5b8c9d2e1a",
+        "parent_event_id": "ec468019-87c1-4da0-b3a4-7d6f4a8b3d2a",
+        "messageId": "HIS-CC-5101",
+        "severity": "AUDIT",
+        "message": "回写成功",
+        "systemAction": "stub_client 写入 target system",
+        "userAction": "无需操作,系统自动完成"
+      },
+      {
+        "_stage": "state_transition",
+        "event_id": "8a9b0c1d-2e3f-4a5b-6c7d-8e9f0a1b2c3d",
+        "parent_event_id": "34344841-3a3b-4c3a-9b27-4a5b8c9d2e1a",
+        "messageId": "HIS-CC-5102",
+        "severity": "AUDIT",
+        "message": "状态推进到 APPLIED",
+        "systemAction": "审计链闭合",
+        "userAction": "无需操作"
+      }
+    ]
+  },
+  "_chain_integrity_assertions": [
+    "chain_size == 7 (注册 + 合规 + 影响面 + 干跑 + 等待 + 回写 + 跃迁)",
+    "无 messageId 重复 — 7 条全是不同编号",
+    "parent_event_id 链接形成链 —— 最后一条 parent 指向倒数第二条",
+    "五要素每条全齐(messageId / severity / message / systemAction / userAction)",
+    "severity 全在 [INFO, WARN, ERROR, BLOCKER, AUDIT] 之内",
+    "messageId 全部匹配正则 ^HIS-CC-[0-9]{4}$"
+  ]
+}

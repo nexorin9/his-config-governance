@@ -1,0 +1,26 @@
+{
+  "_doc": "FFDC 五字段与开放元数据治理框架 FirstFailureDataCapture 兼容结构 1:1 对照的 golden 快照。来源:github_ref/egeria/.../ConformanceSuiteRuntimeException.java + spec.md → ## 开源对照 → FFDC 异常。",
+  "reportedClassName": "ConfigChangeException",
+  "reportedActionDescription": "compliance stage on PRICE item",
+  "reportedCausedBy": "HIS-CC-2004",
+  "relatedProperties": {
+    "qualified_name": "PRICE.OUTPATIENT.ABDOMEN_US",
+    "kind": "PRICE",
+    "findings": [
+      {
+        "code": "NEGATIVE_PRICE",
+        "severity": "BLOCKER",
+        "message": "unit_price < 0",
+        "field": "unit_price"
+      }
+    ]
+  },
+  "caught": null,
+  "_field_mapping": {
+    "reportedClassName": "源框架 FirstFailureDataCapture.className",
+    "reportedActionDescription": "源框架 FirstFailureDataCapture.actionDescription",
+    "reportedCausedBy": "源框架 FirstFailureDataCapture.causedBy (ErrorCode.messageId)",
+    "relatedProperties": "源框架 FirstFailureDataCapture.relatedProperties (脱敏 dict)",
+    "caught": "源框架 FirstFailureDataCapture.caught (原始异常文本摘要)"
+  }
+}

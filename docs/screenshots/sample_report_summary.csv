@@ -1,0 +1,2 @@
+﻿qualified_name,report_kind,audit_chain_size,first_seen,last_seen,state_now,impact_count_medical_orders,impact_count_charge_items,impact_count_insurance_uploads,ffdc_count,state_machine_timeline
+DEMO.PRICE.EXAMPLE_LIPID,,5,2026-08-14T16:45:11.154925+00:00,2026-08-14T16:45:11.155579+00:00,,0,0,0,0,

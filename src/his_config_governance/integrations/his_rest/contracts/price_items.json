@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "kind": "PRICE",
+  "title": "HIS 价表项字段契约",
+  "description": "价表项 (PRICE) 的字段契约。用于规范院内 HIS 与治理系统之间的价表数据交换。替身 (CSV / SQLite) 走同一组字段;真实 REST 接口以此契约为返回结构目标。",
+  "schema_version": "1.0.0",
+  "qualified_name_field": "item_code",
+  "fields": [
+    {
+      "name": "item_code",
+      "type": "string",
+      "required": true,
+      "description": "价表项院内唯一编码;作为 ConfigItem.qualified_name 来源。",
+      "pattern": "^[A-Z0-9_.-]+$"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "required": true,
+      "description": "价表项中文名称。供飞检报告人类可读。"
+    },
+    {
+      "name": "unit_price",
+      "type": "number",
+      "required": true,
+      "description": "单价(人民币元)。不允许负数。",
+      "minimum": 0
+    },
+    {
+      "name": "effective_from",
+      "type": "string",
+      "required": true,
+      "format": "date",
+      "description": "生效起始日 (YYYY-MM-DD)。"
+    },
+    {
+      "name": "effective_to",
+      "type": "string",
+      "required": false,
+      "format": "date",
+      "description": "生效截止日 (YYYY-MM-DD);空字符串或缺省表示长期有效。"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "required": true,
+      "enum": ["HIS_INTERNAL", "HIS_EXTERNAL"],
+      "description": "价表来源 — 院内 HIS 维护 / 外部接口同步。"
+    }
+  ],
+  "example_payload": {
+    "item_code": "EXAMPLE_PRICE_001",
+    "name": "示例项目",
+    "unit_price": 50.00,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source": "HIS_INTERNAL"
+  }
+}
